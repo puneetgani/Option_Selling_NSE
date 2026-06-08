@@ -1,0 +1,5 @@
+.env
+paper_trades.db
+logs/
+__pycache__/
+*.pyc

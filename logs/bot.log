@@ -1,0 +1,113 @@
+2026-06-08 14:56:09,320 | WARNING  | agents.trading_agent | Azure OpenAI not configured — LLM nodes will use rule-based fallback.
+2026-06-08 14:56:09,345 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 14:56:09,348 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 14:56:10,025 | WARNING  | data.kite_pipeline | Kite credentials missing — running in MOCK mode.
+2026-06-08 14:56:10,034 | INFO     | agents.trading_agent | [node_pick_strikes] Setup built:
+Strategy  : Short Put
+Symbol    : NIFTY | Expiry: 2026-06-11
+Regime    : rangebound
+  Leg 1: SELL PE Strike=23900 @ ₹45.1 (IV=25.2% δ=-0.153)
+Net premium: ₹+1128
+Max profit : ₹1128 | Max loss: ₹inf
+Breakevens: 23855 – inf
+Rationale : Bullish/neutral bias, IV rank 58. Sell 23900 PE @ ₹45 credit.
+2026-06-08 14:56:10,035 | WARNING  | agents.trading_agent | [validate_risk] Failed checks: ['Outside entry window (14:56 IST)']
+2026-06-08 14:56:10,036 | INFO     | agents.trading_agent | [DB] Paper trade PT-20260608-145610-5D3DCF inserted.
+2026-06-08 14:56:10,037 | INFO     | agents.trading_agent | [monitor] PT-20260608-145610-5D3DCF open | Simulated P&L: ₹-203 (-18.0%)
+2026-06-08 14:56:10,037 | INFO     | main | Session complete | Status: open | P&L: ₹-203
+2026-06-08 15:23:52,760 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:23:52,761 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:23:52,909 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:24:06,874 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:24:06,953 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:24:06,953 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:28:12,161 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:28:12,162 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:28:12,300 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:28:14,330 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=2 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:28:25,139 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:28:25,180 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:28:25,181 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:30:10,070 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:30:10,071 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:30:10,187 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:30:12,260 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=3 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:30:23,590 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:30:23,630 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:30:23,630 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:35:49,679 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:35:49,680 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:35:49,822 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:35:52,132 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=5 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:01,581 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:01,620 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:01,620 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:01,620 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:01,621 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:01,622 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:03,680 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=6 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:12,622 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:12,626 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:12,627 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:12,627 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:12,629 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:12,630 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:14,643 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=7 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:22,893 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:22,898 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:22,899 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:22,900 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:22,902 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:22,904 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:25,162 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=8 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:33,253 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:33,258 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:33,258 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:33,259 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:33,261 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:33,262 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:35,283 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=9 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:44,149 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:44,151 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:44,152 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:44,152 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:44,153 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:44,154 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:46,102 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=10 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:36:54,721 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:36:54,726 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:36:54,729 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:36:54,730 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:36:54,732 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:36:54,734 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:36:56,800 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=12 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:37:05,457 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:37:05,461 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:37:05,462 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:37:05,463 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:37:05,465 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:37:05,466 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:37:07,481 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=13 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:37:15,574 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:37:15,578 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:37:15,579 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:37:15,580 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:37:15,582 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:37:15,584 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:37:17,546 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=14 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:37:25,281 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:37:25,286 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:37:25,287 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:37:25,288 | INFO     | main | === Starting trading session: NIFTY ===
+2026-06-08 15:37:25,290 | INFO     | agents.trading_agent | [node_fetch_data] Fetching data for NIFTY
+2026-06-08 15:37:25,292 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:37:27,284 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=15 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:37:35,346 | INFO     | httpx | HTTP Request: POST https://lyfe-claude-resource.services.ai.azure.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-08 15:37:35,351 | WARNING  | agents.trading_agent | No strategies applicable today.
+2026-06-08 15:37:35,353 | INFO     | main | Session complete | Status: not_entered | P&L: ₹+0
+2026-06-08 15:42:00,637 | INFO     | data.kite_pipeline | Kite Connect initialised (live data).
+2026-06-08 15:42:00,638 | INFO     | data.kite_pipeline | Collecting NIFTY for 2026-06-04...
+2026-06-08 15:43:26,056 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=16 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:43:26,057 | INFO     | data.kite_pipeline | Collecting NIFTY for 2026-06-05...
+2026-06-08 15:44:51,467 | INFO     | data.kite_pipeline | [DB] Market snapshot saved id=17 | NIFTY 2026-06-09 | 101 CE + 101 PE
+2026-06-08 15:44:51,468 | INFO     | data.kite_pipeline | Historical collect done: 2 new snapshot(s) for NIFTY

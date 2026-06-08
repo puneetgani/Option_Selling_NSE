@@ -1,0 +1,19 @@
+# Core
+kiteconnect>=5.0.1
+python-dotenv>=1.0.0
+pytz>=2024.1
+
+# LangGraph + LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-core>=0.3.0
+
+# Anthropic SDK (used via langchain-anthropic)
+anthropic>=0.49.0
+
+# Scheduling (optional, for production scheduler)
+# apscheduler>=3.10.4
+
+# Development / testing
+pytest>=8.0.0
